@@ -1,0 +1,142 @@
+.testimonials-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.slider-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.slider-btn:hover {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  box-shadow: 0 0 20px rgba(0, 102, 255, 0.4);
+}
+
+.testimonial-content-wrapper {
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 3rem 3rem 3rem;
+  flex-grow: 1;
+}
+
+.quote-icon {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  color: rgba(255, 255, 255, 0.05);
+  z-index: 0;
+}
+
+.testimonial-inner {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.8, 0, 0.2, 1);
+  width: 100%;
+}
+
+.testimonial-slide {
+  min-width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.stars {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.author-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.author-role {
+  color: var(--color-gray);
+  font-size: 0.9rem;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: var(--color-blue);
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .testimonial-slider {
+    position: relative;
+  }
+  
+  .slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .slider-btn.prev { left: -10px; }
+  .slider-btn.next { right: -10px; }
+  
+  .testimonial-content-wrapper {
+    padding: 3rem 2rem 2rem 2rem;
+  }
+  
+  .testimonial-text {
+    font-size: 1.1rem;
+  }
+}
